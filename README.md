@@ -1,6 +1,10 @@
 # Hiệp Sĩ Bỏ Túi (Pocket Knights — an original offline card battler)
 
-**Hiệp Sĩ Bỏ Túi** is a free, open-source, offline hero-collection card battler that runs entirely in the browser as a single HTML file. No server, no account, no installation: open `index.html` and play. Progress is saved locally on the player's device.
+**Hiệp Sĩ Bỏ Túi** is a free, open-source, offline hero-collection card battler that runs entirely in the browser as a single HTML file. No server, no account, no installation. Progress is saved locally on the player's device.
+
+## ▶ Play now
+
+**https://staryuy123.github.io/hiep-si-bo-tui/** — open the link on your phone or computer and play right away, nothing to download.
 
 ## Features
 
